@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Arohma Naturals</title>
+<meta name="description" content="Premium spices and masalas from Pakistan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:wght@400;500;700&family=Noto+Nastaliq+Urdu:wght@500;700&family=Marcellus&family=Cabin:wght@400;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <svg class="logoLeaves" viewBox="0 0 40 40" aria-hidden="true" fill="#C9A24B"><path d="M20 4c6 6 6 14 0 22-6-8-6-16 0-22Z"/><path d="M19 28c-1-9-7-14-15-14 0 9 6 15 15 14Z"/><path d="M21 28c1-9 7-14 15-14 0 9-6 15-15 14Z"/></svg>
+    <span id="brandTop">Arohma Naturals</span>
+  </div>
+  <div class="right"><nav class="nav" aria-label="Sections"><a href="#menu">Shop</a><a href="#story">Story</a><a href="#contact">Contact</a></nav><button class="chip" id="cartBtn" type="button" aria-haspopup="dialog">Cart · 0</button></div>
+</header>
+
+<h1 class="sr" id="h1"></h1>
+
+<section id="hero" aria-label="Our spices">
+  <div class="stage" id="stage">
+    <div class="giant in" id="giant" aria-hidden="true"><span></span><span></span></div>
+    <canvas id="gl" aria-hidden="true"></canvas>
+    <img class="fallback" id="fallback" alt="">
+    <div class="hint" id="hint">Scroll ↓</div>
+    <div class="cap">
+      <div class="wrap">
+        <div class="cap-text" aria-live="polite">
+          <div class="count" id="count"></div>
+          <p class="blurb" id="blurb"></p>
+        </div>
+        <div class="cap-nav">
+          <button class="heroAdd" id="heroAdd" type="button"></button>
+          <div class="dots" id="dots"></div>
+          <button class="arrow" id="prev" type="button" aria-label="Previous spice">←</button>
+          <button class="arrow" id="next" type="button" aria-label="Next spice">→</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="menu" id="menu">
+  <div class="wrap">
+    <div class="eyebrow" id="shopEyebrow"></div>
+    <h2 id="shopTitle"></h2>
+    <div class="filters" id="filters" role="group" aria-label="Filter spices"></div>
+    <div class="cards" id="cards"></div>
+  </div>
+</section>
+
+<section id="man" aria-label="Our promise">
+  <div class="man-in"><div class="wrap"><p class="man-text" id="manText"></p></div></div>
+</section>
+
+<section class="story" id="story">
+  <div class="wrap">
+    <div class="eyebrow" id="stEyebrow"></div>
+    <h2 id="stTitle"></h2>
+    <p class="lede" id="stText"></p>
+    <div class="pillars" id="pillars"></div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="eyebrow" id="ctEyebrow"></div>
+    <h2 id="ctTitle"></h2>
+    <div class="ccards">
+      <div class="ccard"><div class="k">WhatsApp</div><div class="v" id="cWa"></div></div>
+      <div class="ccard"><div class="k">Email</div><div class="v" id="cMail"></div></div>
+      <div class="ccard"><div class="k">Address</div><div class="v" id="cAddr"></div></div>
+    </div>
+  </div>
+</section>
+
+<footer id="foot">
+  <div class="wrap">
+    <div class="mark" id="mark"></div>
+    <div class="foot-row"><span id="footBrand"></span><span id="footNote"></span></div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div id="scrim" hidden></div>
+<aside id="drawer" hidden role="dialog" aria-modal="true" aria-labelledby="dTitle">
+  <div class="printer" id="printer">
+    <span class="led" aria-hidden="true"></span>
+    <h2 id="dTitle">Your cart</h2>
+    <button class="x" id="dClose" type="button" aria-label="Close cart">✕</button>
+  </div>
+  <div class="slot" aria-hidden="true"></div>
+  <div class="feed" id="feed">
+    <div class="paper" id="paper">
+      <div class="p-head">AROHMA NATURALS</div>
+      <div class="p-sub">Spices &amp; masalas · Pakistan</div>
+      <div class="p-sub" id="pDate"></div>
+      <div class="p-rule"></div>
+      <div id="dItems"></div>
+      <div class="p-rule"></div>
+      <div id="dSum"></div>
+      <div class="barcode" id="barcode" aria-hidden="true"></div>
+      <div class="p-thanks">THANK YOU. COME AGAIN.</div>
+      <div class="p-tear" aria-hidden="true">✂ - - - - tear here - - - -</div>
+    </div>
+  </div>
+  <button class="pbtn" id="toCheckout" type="button">Tear off &amp; checkout</button>
+</aside>
+
+<div id="checkout" hidden role="dialog" aria-modal="true" aria-labelledby="coTitle">
+  <div class="wrap co">
+    <div class="co-top"><button class="ghost" id="coBack" type="button">← Back to shop</button><div class="brand">Arohma Naturals</div></div>
+    <div id="coMain">
+      <h2 id="coTitle" tabindex="-1">Checkout</h2>
+      <div class="co-grid">
+        <form id="coForm" novalidate>
+          <fieldset>
+            <legend>Your details</legend>
+            <div class="fgrid">
+              <div class="fld"><label for="coName">Full name</label><input id="coName" autocomplete="name" required aria-describedby="coName-e"><span class="fe" id="coName-e"></span></div>
+              <div class="fld"><label for="coPhone">Mobile number</label><input id="coPhone" type="tel" inputmode="tel" autocomplete="tel" placeholder="03001234567" required aria-describedby="coPhone-e"><span class="fe" id="coPhone-e"></span></div>
+              <div class="fld"><label for="coEmail">Email (optional)</label><input id="coEmail" type="email" autocomplete="email"><span class="fe"></span></div>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Delivery address</legend>
+            <div class="fgrid">
+              <div class="fld" style="grid-column:1/-1"><label for="coAddr">Street address</label><input id="coAddr" autocomplete="street-address" required aria-describedby="coAddr-e"><span class="fe" id="coAddr-e"></span></div>
+              <div class="fld"><label for="coCity">City</label><input id="coCity" autocomplete="address-level2" required aria-describedby="coCity-e"><span class="fe" id="coCity-e"></span></div>
+              <div class="fld"><label for="coProv">Province</label><select id="coProv"><option>Khyber Pakhtunkhwa</option><option>Punjab</option><option>Sindh</option><option>Balochistan</option><option>Islamabad Capital Territory</option><option>Azad Jammu and Kashmir</option><option>Gilgit-Baltistan</option></select><span class="fe"></span></div>
+              <div class="fld" style="grid-column:1/-1"><label for="coNotes">Order notes (optional)</label><textarea id="coNotes"></textarea></div>
+            </div>
+          </fieldset>
+          <fieldset id="payBox">
+            <legend>Payment</legend>
+            <div id="payList"></div>
+          </fieldset>
+          <div class="err" id="coErr" role="alert"></div>
+          <button class="pbtn" type="submit" id="coSubmit">Place order</button>
+        </form>
+        <aside class="co-sum" id="coSum" aria-label="Order summary"></aside>
+      </div>
+    </div>
+    <div class="done" id="coDone" hidden>
+      <h2 id="doneTitle" tabindex="-1">Order ready</h2>
+      <p id="doneMsg"></p>
+      <pre id="doneText"></pre>
+      <div class="btns"><a class="pbtn" id="doneWa" target="_blank" rel="noopener" hidden>Send order on WhatsApp</a><button class="pbtn" id="doneCopy" type="button">Copy order details</button><button class="ghost" id="doneBack" type="button">Back to shop</button></div>
+      <p class="dnote" id="doneNote"></p>
+    </div>
+  </div>
+</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <filter id="melt" x="-5%" y="-10%" width="110%" height="200%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency="0.018 0.004" numOctaves="2" seed="4" result="n"/>
+    <feDisplacementMap id="meltMap" in="SourceGraphic" in2="n" scale="0" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</svg>
+
+<noscript><p style="padding:24px;color:#F3E6CC">This site needs JavaScript to show products.</p></noscript>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="js/stage.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
