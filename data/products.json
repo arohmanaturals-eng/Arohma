@@ -163,7 +163,7 @@
       "desc": "Mild, citrusy base for karahi, salan and every gravy.",
       "tag": "Everyday",
       "weight": "50g",
-      "price": 220,
+      "price": 100,
       "pack": "pouch",
       "page": "#4F7A3A",
       "label": "#141210",
@@ -178,9 +178,11 @@
       "sizes": [
         {
           "weight": "50g",
-          "price": 220
+          "price": 100,
+          "salePrice": 80
         }
-      ]
+      ],
+      "salePrice": 80
     }
   ]
 }
