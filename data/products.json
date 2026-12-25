@@ -134,7 +134,7 @@
       "desc": "A warm blend of aromatic spices, stirred in at the end.",
       "tag": "Blends",
       "weight": "50g",
-      "price": 320,
+      "price": 160,
       "pack": "pouch",
       "page": "#6B3E22",
       "label": "#141210",
@@ -149,9 +149,11 @@
       "sizes": [
         {
           "weight": "50g",
-          "price": 320
+          "price": 160,
+          "salePrice": 130
         }
-      ]
+      ],
+      "salePrice": 130
     },
     {
       "id": "dhania-powder",
