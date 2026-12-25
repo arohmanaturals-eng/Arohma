@@ -347,9 +347,17 @@
     var lastA = 1, lastZ = 7;
     function resize() {
       var w = canvas.clientWidth || host.clientWidth || 600, h = canvas.clientHeight || host.clientHeight || 600; if (!w || !h) return;
-      renderer.setSize(w, h, false); var a = w / h; camera.aspect = a; lastA = a; lastZ = Math.max(7, 4.3 / a); camera.position.set(0, 0, lastZ); baseY = a < 1 ? .15 : 0; burstGroup.position.y = baseY; camera.updateProjectionMatrix(); layout(a, lastZ);
+      renderer.setSize(w, h, false); var a = w / h; camera.aspect = a; lastA = a; lastZ = Math.max(7, 4.3 / a); baseY = a < 1 ? .15 : 0;
+      /* Portrait phones: fit the pouch into the space between the top bar and the caption block, so the text never covers it. */
+      var cap = host && host.querySelector ? host.querySelector('.cap') : null;
+      if (a < 1 && cap) {
+        var capH = cap.offsetHeight, topPad = 70, u = (h - capH - topPad) / h;
+        if (u > .25) { lastZ = Math.max(lastZ, 2.6 / (.82 * u * .6306)); var c = (topPad + (h - capH)) / 2 / h; baseY = Math.max(baseY, (.5 - c) * .6306 * lastZ); }
+      }
+      camera.position.set(0, 0, lastZ); burstGroup.position.y = baseY; camera.updateProjectionMatrix(); layout(a, lastZ);
     }
     resize();
+    try { var capEl = host && host.querySelector ? host.querySelector('.cap') : null; if (capEl && g.ResizeObserver) new g.ResizeObserver(function () { resize(); }).observe(capEl); } catch (e) { }
     return {
       resize: resize,
       setProducts: function (products, baked, keepBurst) {
