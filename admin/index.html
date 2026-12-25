@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Shop admin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:wght@400;500;700&family=Marcellus&family=Cabin:wght@400;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <div class="logo"><i aria-hidden="true"></i><span id="adminBrand">Shop admin</span></div>
+    <div class="bar-r">
+      <button class="chipbtn" id="connChip" type="button">Not connected</button>
+      <a class="btn small quiet" href="../" target="_blank" rel="noopener">View site</a>
+      <button class="btn primary" id="publish" type="button" disabled>Publish changes</button>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="tabs" role="tablist" aria-label="Admin sections">
+      <button role="tab" id="t-products" aria-controls="p-products" aria-selected="true" data-tab="products">Products</button>
+      <button role="tab" id="t-site" aria-controls="p-site" aria-selected="false" data-tab="site" tabindex="-1">Site and contacts</button>
+      <button role="tab" id="t-orders" aria-controls="p-orders" aria-selected="false" data-tab="orders" tabindex="-1">Orders</button>
+      <button role="tab" id="t-connect" aria-controls="p-connect" aria-selected="false" data-tab="connect" tabindex="-1">GitHub connection</button>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <p class="banner" id="banner" role="status" hidden></p>
+
+  <!-- PRODUCTS -->
+  <section id="p-products" role="tabpanel" aria-labelledby="t-products">
+    <div class="prodgrid">
+      <aside class="plist" aria-label="Products">
+        <div id="plist"></div>
+        <button class="btn" id="addProd" type="button">Add product</button>
+      </aside>
+      <div class="peditor">
+        <div class="preview">
+          <div class="pv" id="pv">
+            <canvas id="pvCanvas" aria-label="Live 3D preview"></canvas>
+            <img class="pvImg" id="pvImg" alt="Pack preview">
+            <div class="pvHint">Drag to turn</div>
+            <div class="pvBtns"><button class="btn small" id="replay" type="button">Replay burst</button><button class="btn small" id="dlPng" type="button">Download label PNG</button></div>
+          </div>
+        </div>
+        <form id="pform" onsubmit="return false"></form>
+      </div>
+    </div>
+  </section>
+
+  <!-- SITE -->
+  <section id="p-site" role="tabpanel" aria-labelledby="t-site" hidden>
+    <form id="sform" class="narrow" onsubmit="return false"></form>
+  </section>
+
+  <!-- ORDERS -->
+  <section id="p-orders" role="tabpanel" aria-labelledby="t-orders" hidden>
+    <div class="narrow">
+      <h2>Orders</h2>
+      <p class="muted" id="ordersIntro"></p>
+      <div class="f"><label for="orderKey">Admin key (kept in this browser only)</label><input type="password" id="orderKey" autocomplete="off"></div>
+      <div class="row"><button class="btn primary" id="loadOrders" type="button">Load orders</button></div>
+      <p class="err" id="ordersErr" role="alert"></p>
+      <div id="orders"></div>
+    </div>
+  </section>
+
+  <!-- CONNECT -->
+  <section id="p-connect" role="tabpanel" aria-labelledby="t-connect" hidden>
+    <form class="narrow" id="cform" onsubmit="return false">
+      <h2>GitHub connection</h2>
+      <p class="muted">Publishing saves your changes as commits to your GitHub repository. GitHub Pages then rebuilds the site. Use a fine-grained token that only has access to this repository, with "Contents: Read and write".</p>
+      <div class="grid">
+        <div class="f"><label for="cOwner">GitHub user or organisation</label><input id="cOwner" autocomplete="off"></div>
+        <div class="f"><label for="cRepo">Repository name</label><input id="cRepo" autocomplete="off"></div>
+        <div class="f"><label for="cBranch">Branch</label><input id="cBranch" autocomplete="off" value="main"></div>
+      </div>
+      <div class="f"><label for="cToken">Access token</label><input id="cToken" type="password" autocomplete="off" placeholder="github_pat_..."></div>
+      <label class="chk"><input type="checkbox" id="cRemember"> Remember the token in this browser</label>
+      <p class="hint">The token is stored only in this browser and sent only to api.github.com. Do not tick "remember" on a shared computer.</p>
+      <div class="row"><button class="btn primary" id="cSave" type="button">Connect</button><button class="btn quiet" id="cForget" type="button">Disconnect and forget token</button></div>
+      <p class="err" id="cErr" role="alert"></p>
+    </form>
+  </section>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="../js/stage.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>
