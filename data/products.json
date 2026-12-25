@@ -8,7 +8,7 @@
       "desc": "Fine, deep-red heat for curries, marinades and chutneys.",
       "tag": "Heat",
       "weight": "50g",
-      "price": 250,
+      "price": 120,
       "pack": "pouch",
       "page": "#A91D17",
       "label": "#141210",
@@ -19,7 +19,20 @@
       "burst": "chilli",
       "labelImage": "",
       "photoImage": "",
-      "visible": true
+      "visible": true,
+      "sizes": [
+        {
+          "weight": "50g",
+          "price": 120,
+          "salePrice": 90
+        },
+        {
+          "weight": "100g",
+          "price": 240,
+          "salePrice": 180
+        }
+      ],
+      "salePrice": 90
     },
     {
       "id": "crushed-chilli",
@@ -40,7 +53,13 @@
       "burst": "crushed",
       "labelImage": "",
       "photoImage": "",
-      "visible": true
+      "visible": true,
+      "sizes": [
+        {
+          "weight": "50g",
+          "price": 280
+        }
+      ]
     },
     {
       "id": "turmeric-powder",
@@ -61,7 +80,13 @@
       "burst": "turmeric",
       "labelImage": "",
       "photoImage": "",
-      "visible": true
+      "visible": true,
+      "sizes": [
+        {
+          "weight": "50g",
+          "price": 200
+        }
+      ]
     },
     {
       "id": "chaat-masala",
@@ -82,7 +107,13 @@
       "burst": "chaat",
       "labelImage": "",
       "photoImage": "",
-      "visible": true
+      "visible": true,
+      "sizes": [
+        {
+          "weight": "50g",
+          "price": 260
+        }
+      ]
     },
     {
       "id": "garam-masala",
@@ -103,7 +134,13 @@
       "burst": "garam",
       "labelImage": "",
       "photoImage": "",
-      "visible": true
+      "visible": true,
+      "sizes": [
+        {
+          "weight": "50g",
+          "price": 320
+        }
+      ]
     },
     {
       "id": "dhania-powder",
@@ -124,7 +161,13 @@
       "burst": "dhania",
       "labelImage": "",
       "photoImage": "",
-      "visible": true
+      "visible": true,
+      "sizes": [
+        {
+          "weight": "50g",
+          "price": 220
+        }
+      ]
     }
   ]
 }
