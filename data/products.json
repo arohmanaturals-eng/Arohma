@@ -24,15 +24,15 @@
         {
           "weight": "50g",
           "price": 120,
-          "salePrice": 90
+          "salePrice": 100
         },
         {
           "weight": "100g",
           "price": 240,
-          "salePrice": 180
+          "salePrice": 200
         }
       ],
-      "salePrice": 90
+      "salePrice": 100
     },
     {
       "id": "crushed-chilli",
