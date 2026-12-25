@@ -42,7 +42,7 @@
       "desc": "Coarse flakes with seeds for pizza, noodles, tadka and achar.",
       "tag": "Heat",
       "weight": "50g",
-      "price": 280,
+      "price": 110,
       "pack": "pouch",
       "page": "#D2491A",
       "label": "#141210",
@@ -57,9 +57,16 @@
       "sizes": [
         {
           "weight": "50g",
-          "price": 280
+          "price": 110,
+          "salePrice": 90
+        },
+        {
+          "weight": "100g",
+          "price": 220,
+          "salePrice": 180
         }
-      ]
+      ],
+      "salePrice": 90
     },
     {
       "id": "turmeric-powder",
