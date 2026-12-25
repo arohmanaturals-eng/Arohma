@@ -76,7 +76,7 @@
       "desc": "Earthy golden colour for daal, rice and everyday sabzi.",
       "tag": "Everyday",
       "weight": "50g",
-      "price": 200,
+      "price": 100,
       "pack": "pouch",
       "page": "#E0A100",
       "label": "#141210",
@@ -91,9 +91,11 @@
       "sizes": [
         {
           "weight": "50g",
-          "price": 200
+          "price": 100,
+          "salePrice": 70
         }
-      ]
+      ],
+      "salePrice": 70
     },
     {
       "id": "chaat-masala",
@@ -103,7 +105,7 @@
       "desc": "Tangy, salty sprinkle for fruit chaat, fries and papri.",
       "tag": "Blends",
       "weight": "50g",
-      "price": 260,
+      "price": 110,
       "pack": "pouch",
       "page": "#5F6D22",
       "label": "#141210",
@@ -118,9 +120,11 @@
       "sizes": [
         {
           "weight": "50g",
-          "price": 260
+          "price": 110,
+          "salePrice": 90
         }
-      ]
+      ],
+      "salePrice": 90
     },
     {
       "id": "garam-masala",
