@@ -64,6 +64,11 @@
           "weight": "100g",
           "price": 220,
           "salePrice": 180
+        },
+        {
+          "weight": "250g",
+          "price": 550,
+          "salePrice": 450
         }
       ],
       "salePrice": 90
