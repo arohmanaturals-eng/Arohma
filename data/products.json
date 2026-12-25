@@ -156,6 +156,11 @@
           "weight": "50g",
           "price": 160,
           "salePrice": 130
+        },
+        {
+          "weight": "250",
+          "price": 800,
+          "salePrice": 650
         }
       ],
       "salePrice": 130
