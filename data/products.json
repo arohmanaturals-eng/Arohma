@@ -200,6 +200,11 @@
           "weight": "50g",
           "price": 100,
           "salePrice": 80
+        },
+        {
+          "weight": "100g",
+          "price": 200,
+          "salePrice": 160
         }
       ],
       "salePrice": 80
