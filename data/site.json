@@ -57,7 +57,7 @@
       "name": "Easypaisa",
       "desc": "Send the payment from your phone. Details are shown after you place the order.",
       "note": "Please pay {total} on this number 03432111101 and send the screenshot here.",
-      "enabled": false
+      "enabled": true
     }
   ],
   "waTemplate": "*{brand}*\nOrder {ref}\n{date}\n------------------------\n{items}\n------------------------\nSubtotal: {subtotal}\nDelivery: {delivery}\n*TOTAL: {total}*\n------------------------\nPayment: {payment}\n\nName: {name}\nPhone: {phone}\nAddress: {address}\nEmail: {email}\nNotes: {notes}"
