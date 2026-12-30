@@ -6,7 +6,7 @@
   "freeOver": 3000,
   "whatsapp": "923369249391",
   "email": "arohmanaturals@gmail.com",
-  "address": "Khyber Pakhtunkhwa, Pakistan",
+  "address": "Abbottabad, Khyber Pakhtunkhwa, Pakistan",
   "orderEndpoint": "https://script.google.com/macros/s/AKfycbyuRdwKH4h9l3lEMbtEli8p80iICPiwhIIsOlLKynXj86DGhiCHKbKsrjT3FqE1pG_0wA/exec",
   "sealText": "100%|PURE",
   "showSeal": true,
@@ -48,19 +48,13 @@
   "footer": "© 2026 Arohma Naturals. All rights reserved.",
   "payments": [
     {
-      "name": "Cash on delivery",
-      "desc": "Pay when your order arrives.",
-      "note": "Please keep {total} ready for the rider.",
-      "enabled": true
-    },
-    {
       "name": "Bank transfer",
       "desc": "Pay before dispatch. Payment details are shown after you place the order.",
       "note": "Please pay {total} to our bank account (add your account details here in the admin) and send the screenshot here.",
       "enabled": true
     },
     {
-      "name": "JazzCash / Easypaisa",
+      "name": "Easypaisa",
       "desc": "Send the payment from your phone. Details are shown after you place the order.",
       "note": "Please pay {total} on this number 03432111101 and send the screenshot here.",
       "enabled": false
