@@ -51,7 +51,7 @@
       "name": "Bank transfer",
       "desc": "Pay before dispatch. Payment details are shown after you place the order.",
       "note": "Please pay {total} to our bank account (add your account details here in the admin) and send the screenshot here.",
-      "enabled": true
+      "enabled": false
     },
     {
       "name": "Easypaisa",
